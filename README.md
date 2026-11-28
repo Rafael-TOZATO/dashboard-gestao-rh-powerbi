@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-dashboard-gestao-recursos-humanos.jpg" alt="Dashboard de Gestão de Recursos Humanos Banner" width="100%">
+  <img src="1795842528770.gif" alt="Dashboard de Gestão de Recursos Humanos — Dados que Impulsionam Pessoas e Grandes Resultados" title="Dashboard de Gestão de Recursos Humanos — Dados que Impulsionam Pessoas e Grandes Resultados" width="100%">
 </p>
 
 <p align="center">
